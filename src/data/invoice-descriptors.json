@@ -1,0 +1,118 @@
+[
+  {
+    "code": "health-center-invoice",
+    "name": "Health Center Invoice",
+    "facilityLabel": "Health center",
+    "orientation": "portrait",
+    "frequency": "quarterlyNov",
+    "periodFormat": "quarter",
+    "paymentRule": "health_center_payment",
+    "dataSets": [
+      "XK8MHYfhZQ1",
+      "OZ0XQeaq9PA",
+      "Pe0GYywXTS7"
+    ],
+    "dataElementGroups": [
+      "sAKB32kTSsQ",
+      "vwJ0DEWAEer"
+    ],
+    "organisationUnitGroup": "c0qflQrvmUG",
+    "testData": [
+      {
+        "period": "2018NovQ1",
+        "orgUnit": "TwSa8zUu09Q"
+      }
+    ]
+  },
+  {
+    "code": "hospital-invoice",
+    "name": "Hospital Invoice",
+    "facilityLabel": "Hospital",
+    "orientation": "portrait",
+    "frequency": "quarterlyNov",
+    "periodFormat": "quarter",
+    "paymentRule": "hospital_payment",
+    "dataSets": [
+      "XK8MHYfhZQ1",
+      "DVlww5Lghmh"
+    ],
+    "dataElementGroups": [
+      "hsjCFAx3DNI"
+    ],
+    "organisationUnitGroup": "fvbplxv1oRw",
+    "testData": [
+      {
+        "period": "2018NovQ1",
+        "orgUnit": "TwSa8zUu09Q"
+      }
+    ]
+  },
+  {
+    "code": "zone-invoice",
+    "name": "Zonal Health Department Performance Invoice",
+    "facilityLabel": "Zonal Health Department",
+    "facilityKey": "facility",
+    "orientation": "portrait",
+    "frequency": "quarterlyNov",
+    "dataSets": [
+      "L2If6e7V6PH",
+      "qjl5olAPfA0",
+      "LM9wwsaxt4S"
+    ],
+    "dataElementGroups": [
+      "kE7f7MWlMk3"
+    ],
+    "organisationUnitGroup": "Tly4W2DDFLD",
+    "payment_rule": "zhd_payment",
+    "quantity_package": "zhd"
+  },
+  {
+    "code": "woreda-invoice",
+    "name": "Woreda Health Office Performance Invoice",
+    "facilityLabel": "Woreda Health Office",
+    "facilityKey": "facility",
+    "orientation": "portrait",
+    "frequency": "quarterlyNov",
+    "dataSets": [
+      "PNvJlRdABZp",
+      "cUgnzmmKGSr",
+      "CVX3WxKLCJa"
+    ],
+    "dataElementGroups": [],
+    "organisationUnitGroup": "snkgwcT2i21",
+    "payment_rule": "who_payment",
+    "quantity_package": "who"
+  },
+  {
+    "code": "cbo-invoice",
+    "name": "CBO Invoice",
+    "facilityLabel": "Facility",
+    "facilityKey": "facility",
+    "orientation": "portrait",
+    "frequency": "quarterlyNov",
+    "organisationUnitGroup": "Jr6rqRqLpTZ",
+    "dataSets": [
+      "OZ0XQeaq9PA",
+      "bmDhqaQ3krm"
+    ],
+    "dataElementGroups": [],
+    "payment_rule": "cbo_payment",
+    "quantity_package": "cbo"
+  },
+  {
+    "code": "purchaser-invoice",
+    "name": "Purchaser Performance Invoice",
+    "facilityLabel": "EHIS",
+    "facilityKey": "facility",
+    "orientation": "portrait",
+    "frequency": "quarterlyNov",
+    "organisationUnitGroup": "Tly4W2DDFLD",
+    "dataSets": [
+      "E82I6mgpoRl",
+      "hJsuMarojaM"
+    ],
+    "dataElementGroups": [],
+    "payment_rule": "purchaser_payment",
+    "quantity_package": "purchaser"
+  }
+]

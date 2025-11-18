@@ -1,0 +1,34 @@
+[
+  {
+    "name": "PBF - Health Center - Price",
+    "dataSet": "HdXnT35NO6r"
+  },
+  {
+    "name": "PBF - Hospital - Prices",
+    "dataSet": "VYhcuyhqt8P"
+  },
+  {
+    "name": "PBF - Purchaser - Prices",
+    "dataSet": "Ota7j3xFiSO"
+  },
+  {
+    "name": "PBF - WHO - Prices",
+    "dataSet": "IFzQbj4gpdD"
+  },
+  {
+    "name": "PBF - ZHD - Prices",
+    "dataSet": "wNFQTYqutEm"
+  },
+  {
+    "name": "PBF - Regional Equity",
+    "dataSet": "tWgtSA5btdw"
+  },
+  {
+    "name": "PBF - Facility Quality Prices",
+    "dataSet": "fuuWU6CKJGG"
+  },
+  {
+    "name": "PBF - CBO Prices",
+    "dataSet": "iPJreDvc2Yl"
+  }
+]
